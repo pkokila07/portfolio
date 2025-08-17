@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kokila — Creative Frontend Portfolio</title>
+  <meta name="description" content="Unique portfolio of Kokila, MCA graduate and frontend developer specializing in HTML, CSS, JavaScript, and React." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>✨</text></svg>">
+  <style>
+    body{margin:0;font-family:'Poppins', Arial, sans-serif;background:#0e0e17;color:#f5f7fa;line-height:1.7}
+    header{padding:20px;background:#111827;position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,0.5)}
+    header h1{font-size:1.5rem;color:#00f5d4;margin:0}
+    header nav a{margin:0 12px;color:#f5f7fa;text-decoration:none;font-weight:500;transition:.3s}
+    header nav a:hover{color:#00f5d4}
+    .container{max-width:1100px;margin:auto;padding:20px}
+    h2{color:#00f5d4;margin-bottom:12px;font-size:1.6rem;position:relative}
+    h2::after{content:'';display:block;width:60px;height:3px;background:#00f5d4;margin-top:6px;border-radius:2px}
+    .section{padding:60px 0;border-bottom:1px solid #1f2937}
+    .skills ul,.projects ul{list-style:none;padding:0}
+    .skills li,.projects li{background:#1f2937;padding:14px 18px;margin:8px 0;border-radius:8px;color:#e5e7eb;transition:.3s}
+    .skills li:hover,.projects li:hover{transform:translateX(6px);background:#222c3d}
+    .btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;transition:.3s}
+    .btn.primary{background:linear-gradient(90deg,#7c5cff,#00f5d4);color:#fff}
+    .btn.primary:hover{opacity:0.9}
+    .btn.ghost{border:2px solid #00f5d4;color:#00f5d4}
+    .btn.ghost:hover{background:#00f5d4;color:#0e0e17}
+    footer{background:#111827;padding:30px;text-align:center;color:#9ca3af;font-size:.9rem}
+    .socials a{margin:0 8px;color:#9ca3af;font-size:1.3rem;transition:.3s}
+    .socials a:hover{color:#00f5d4}
+  </style>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;justify-content:space-between;">
+      <h1>Kokila</h1>
+      <nav>
+        <a href="#summary">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="summary" class="section">
+      <h2>About Me</h2>
+      <p>Hi ✨ I’m <strong>Kokila</strong>, a creative Frontend Developer with an MCA degree. 
+        I craft modern, fast, and responsive websites with a focus on aesthetics and performance.
+         Skilled in HTML, CSS, JavaScript, React.js, and e-commerce UI design. Passionate about building 
+         digital experiences that stand out uniquely.</p>
+      <div style="margin-top:20px">
+        <a href="#projects" class="btn primary">See My Work</a>
+        <a href="kokila_resume.pdf" class="btn ghost" download>Download Resume</a>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <p><strong>MCA</strong> — AVS College of Arts & Science (2022–2024)</p>
+      <p><strong>B.Com CA</strong> — Kailash Women’s College (2019–2022)</p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        <ul>
+          <li>Frontend: HTML5, CSS3, Bootstrap 5, JavaScript, React.js</li>
+          <li>Backend: Python</li>
+          <li>Database: MySQL</li>
+          <li>Version Control: Git & GitHub</li>
+          <li>Responsive Web Design</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <ul>
+          <li><strong>E-Commerce Website for Flowers:</strong> Designed a unique flower delivery site with cart & checkout using HTML, CSS, and JavaScript.</li>
+          <li><strong>Tender Coconut Predictor:</strong> Machine learning model with LOG edge detection for coconut classification and glucose prediction.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <h2>Certifications</h2>
+      <p>Python Full Stack Development Career Program — Edex Tech IT Solutions (Jul 2024 – Dec 2024)</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <p><strong>Email:</strong> <a href="mailto:kokilakokila83322@gmail.com">kokilakokila83322@gmail.com</a></p>
+      <p><strong>Phone:</strong> 9360685916</p>
+      <p><strong>GitHub:</strong> <a href="mailto:https://github.com/pkokila07/new-shop">github.com/pkokila07</a></p>
+      <p><strong>Location:</strong> Salem, India</p>
+      <div class="socials">
+        <a href="https://github.com/pkokila07/new-shop" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:kokilakokila83322@gmail.com"><i class="fas fa-envelope"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Kokila — Creative Frontend website</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
